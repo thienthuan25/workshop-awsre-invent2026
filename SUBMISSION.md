@@ -1,7 +1,7 @@
 # SUBMISSION — Take Ownership Web Shop
 
 ## 1. Thí sinh
-`<HỌ TÊN>` *(điền trước khi nộp)*
+*Nguyễn Thiên Thuận*
 
 ## 2. URL mở app
 [http://localhost:5173](http://localhost:5173) — sau khi chạy `npm install` rồi `npm run dev`
