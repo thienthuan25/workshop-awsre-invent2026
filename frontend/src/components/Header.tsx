@@ -29,7 +29,7 @@ export function Header() {
           letterSpacing: "-0.3px",
         }}
       >
-        Take Ownership
+        Renewd
       </Link>
       <nav style={{ display: "flex", gap: 24, alignItems: "center", fontSize: "0.9rem" }}>
         <Link to="/" style={{ color: "var(--midnight)", fontWeight: 500 }}>
