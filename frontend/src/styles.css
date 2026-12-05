@@ -1,0 +1,128 @@
+:root {
+  --sea-green: #06D6A0;
+  --marigold: #FFC145;
+  --coral: #F78C6B;
+  --cerulean: #118AB2;
+  --raspberry: #EF476F;
+  --midnight: #073B4C;
+  --sea-mist: #CDD8DB;
+  --page: #F0F4F5;
+  --panel: #FFFFFF;
+  --sea-green-ink: #047857;
+  --marigold-ink: #8A5A00;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-serif: "Instrument Serif", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--page);
+  color: var(--midnight);
+  min-height: 100vh;
+}
+
+a {
+  color: var(--sea-green-ink);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input, select, textarea {
+  font-family: var(--font-body);
+}
+
+.btn-primary {
+  background: var(--sea-green);
+  color: var(--midnight);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity 0.15s;
+}
+.btn-primary:hover:not(:disabled) { opacity: 0.85; }
+.btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-secondary {
+  background: var(--sea-mist);
+  color: var(--midnight);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+.btn-secondary:hover { opacity: 0.85; }
+
+.btn-danger {
+  background: var(--raspberry);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.panel {
+  background: var(--panel);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.error-text {
+  color: var(--raspberry);
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.sold-out-badge {
+  background: var(--raspberry);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.money {
+  font-family: var(--font-mono);
+  font-weight: 500;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--page);
+  font-size: 0.9rem;
+}
+th {
+  font-weight: 600;
+  background: var(--page);
+}

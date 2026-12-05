@@ -1,9 +1,9 @@
 node_modules/
 .venv/
-__pycache__/
+data/
 *.db
-*.sqlite
-dist/
 test-results/
 playwright-report/
-.DS_Store
+frontend/dist/
+__pycache__/
+.pytest_cache/
